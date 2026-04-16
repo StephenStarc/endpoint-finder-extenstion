@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"from PIL import Image; print\\(''PIL available''\\)\")",
+      "Bash(python3 -c \"import importlib; importlib.import_module\\(''PIL''\\); print\\(''ok''\\)\")",
+      "Bash(python3:*)"
+    ]
+  }
+}

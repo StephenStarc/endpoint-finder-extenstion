@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Endpoint Radar</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Endpoint Radar</h1>
+      <p class="subtitle" id="domain"></p>
+    </header>
+
+    <div class="controls">
+      <button id="toggleBtn" class="btn btn-start">Start Capture</button>
+      <button id="clearBtn" class="btn btn-clear" title="Clear endpoints">Clear</button>
+    </div>
+
+    <div class="stats">
+      <span id="count">0 endpoints</span>
+      <button id="copyBtn" class="btn-icon" title="Copy all">Copy</button>
+    </div>
+
+    <div class="endpoint-list" id="endpointList">
+      <div class="empty-state">Click "Start Capture" and browse the site to discover endpoints.</div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
