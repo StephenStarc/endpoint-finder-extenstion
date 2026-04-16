@@ -4,6 +4,10 @@ A Chrome extension that detects and logs all API endpoints in real-time while yo
 
 Modern SPAs (React, Next.js, etc.) hide endpoints inside dynamic API calls, JS bundles, and authenticated flows — traditional crawlers miss these. Endpoint Radar catches them all.
 
+<img width="3022" height="1164" alt="image" src="https://github.com/user-attachments/assets/4b9ef7c3-b99a-43c7-8ebc-76a868675303" />
+
+<img width="3024" height="1164" alt="image" src="https://github.com/user-attachments/assets/80dc8f64-dad7-42e6-a057-e9a3d360a3d8" />
+
 ## Features
 
 - **Network Capture** — Intercepts all XHR/fetch requests and logs URL + method
